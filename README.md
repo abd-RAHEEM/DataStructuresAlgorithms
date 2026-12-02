@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/abd-RAHEEM/DataStructuresAlgorithms/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1020-number-of-enclaves](https://github.com/abd-RAHEEM/DataStructuresAlgorithms/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/abd-RAHEEM/DataStructuresAlgorithms/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1094-car-pooling](https://github.com/abd-RAHEEM/DataStructuresAlgorithms/tree/master/1094-car-pooling) |
 | [1260-shift-2d-grid](https://github.com/abd-RAHEEM/DataStructuresAlgorithms/tree/master/1260-shift-2d-grid) |
 | [1306-jump-game-iii](https://github.com/abd-RAHEEM/DataStructuresAlgorithms/tree/master/1306-jump-game-iii) |
 | [1340-jump-game-v](https://github.com/abd-RAHEEM/DataStructuresAlgorithms/tree/master/1340-jump-game-v) |
@@ -273,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0853-car-fleet](https://github.com/abd-RAHEEM/DataStructuresAlgorithms/tree/master/0853-car-fleet) |
 | [0977-squares-of-a-sorted-array](https://github.com/abd-RAHEEM/DataStructuresAlgorithms/tree/master/0977-squares-of-a-sorted-array) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/abd-RAHEEM/DataStructuresAlgorithms/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1094-car-pooling](https://github.com/abd-RAHEEM/DataStructuresAlgorithms/tree/master/1094-car-pooling) |
 | [1340-jump-game-v](https://github.com/abd-RAHEEM/DataStructuresAlgorithms/tree/master/1340-jump-game-v) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/abd-RAHEEM/DataStructuresAlgorithms/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/abd-RAHEEM/DataStructuresAlgorithms/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -357,6 +359,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/abd-RAHEEM/DataStructuresAlgorithms/tree/master/0239-sliding-window-maximum) |
 | [0743-network-delay-time](https://github.com/abd-RAHEEM/DataStructuresAlgorithms/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/abd-RAHEEM/DataStructuresAlgorithms/tree/master/0787-cheapest-flights-within-k-stops) |
+| [1094-car-pooling](https://github.com/abd-RAHEEM/DataStructuresAlgorithms/tree/master/1094-car-pooling) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/abd-RAHEEM/DataStructuresAlgorithms/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1631-path-with-minimum-effort](https://github.com/abd-RAHEEM/DataStructuresAlgorithms/tree/master/1631-path-with-minimum-effort) |
 | [3296-minimum-number-of-seconds-to-make-mountain-height-zero](https://github.com/abd-RAHEEM/DataStructuresAlgorithms/tree/master/3296-minimum-number-of-seconds-to-make-mountain-height-zero) |
@@ -366,6 +369,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0657-robot-return-to-origin](https://github.com/abd-RAHEEM/DataStructuresAlgorithms/tree/master/0657-robot-return-to-origin) |
 | [0682-baseball-game](https://github.com/abd-RAHEEM/DataStructuresAlgorithms/tree/master/0682-baseball-game) |
 | [0874-walking-robot-simulation](https://github.com/abd-RAHEEM/DataStructuresAlgorithms/tree/master/0874-walking-robot-simulation) |
+| [1094-car-pooling](https://github.com/abd-RAHEEM/DataStructuresAlgorithms/tree/master/1094-car-pooling) |
 | [1260-shift-2d-grid](https://github.com/abd-RAHEEM/DataStructuresAlgorithms/tree/master/1260-shift-2d-grid) |
 | [1680-concatenation-of-consecutive-binary-numbers](https://github.com/abd-RAHEEM/DataStructuresAlgorithms/tree/master/1680-concatenation-of-consecutive-binary-numbers) |
 | [2075-decode-the-slanted-ciphertext](https://github.com/abd-RAHEEM/DataStructuresAlgorithms/tree/master/2075-decode-the-slanted-ciphertext) |
@@ -380,6 +384,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/abd-RAHEEM/DataStructuresAlgorithms/tree/master/0238-product-of-array-except-self) |
+| [1094-car-pooling](https://github.com/abd-RAHEEM/DataStructuresAlgorithms/tree/master/1094-car-pooling) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/abd-RAHEEM/DataStructuresAlgorithms/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1674-minimum-moves-to-make-array-complementary](https://github.com/abd-RAHEEM/DataStructuresAlgorithms/tree/master/1674-minimum-moves-to-make-array-complementary) |
 | [1732-find-the-highest-altitude](https://github.com/abd-RAHEEM/DataStructuresAlgorithms/tree/master/1732-find-the-highest-altitude) |
