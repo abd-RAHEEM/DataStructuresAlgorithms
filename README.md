@@ -212,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/abd-RAHEEM/DataStructuresAlgorithms/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3838-weighted-word-mapping](https://github.com/abd-RAHEEM/DataStructuresAlgorithms/tree/master/3838-weighted-word-mapping) |
 | [3884-first-matching-character-from-both-ends](https://github.com/abd-RAHEEM/DataStructuresAlgorithms/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/abd-RAHEEM/DataStructuresAlgorithms/tree/master/3894-traffic-signal-color) |
 ## Backtracking
 |  |
 | ------- |
@@ -356,6 +357,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3875-construct-uniform-parity-array-i](https://github.com/abd-RAHEEM/DataStructuresAlgorithms/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/abd-RAHEEM/DataStructuresAlgorithms/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/abd-RAHEEM/DataStructuresAlgorithms/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/abd-RAHEEM/DataStructuresAlgorithms/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
@@ -405,6 +407,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/abd-RAHEEM/DataStructuresAlgorithms/tree/master/3653-xor-after-range-multiplication-queries-i) |
 | [3838-weighted-word-mapping](https://github.com/abd-RAHEEM/DataStructuresAlgorithms/tree/master/3838-weighted-word-mapping) |
 | [3842-toggle-light-bulbs](https://github.com/abd-RAHEEM/DataStructuresAlgorithms/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/abd-RAHEEM/DataStructuresAlgorithms/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
 |  |
 | ------- |
